@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="Quiz.css">
+    <script src="Quiz.js" defer></script>
+</head>
+<body>
+    <div class="contentContainer">
+        <div class="screen active" id="startScreen">
+            <h1>Quiz Time!</h1>
+            <p>Test your knowledge with these fun questions</p>
+            <button class="startBtn button" id="start">Start Quiz</button>
+        </div>
+        <div class="screen" id="jsquizScreen">
+            <div class="headerSection">
+                <h2 id="questionPart">Find the odd one out!</h2>
+                <div class="questionInfo">
+                    <p>Question <span id="attemptingQtn">1</span> of <span id="totalQtn">5</span></p>
+                    <p>Score: <span id="currentScore">0</span></p>
+                </div>
+            </div>
+            <div class="ansOptions" id="jsAnswers">
+            </div>
+            <div class="progressContainer">
+                <div id="progressBar" class="progress">
+
+                </div>
+            </div>
+        </div>
+        <div class="screen" id="resultScreen">
+            <h2>Quiz Results</h2>
+            <div class="resultDisplay">
+                <p>You scored <span id="resultScore">0</span> out of <span id="totalScore">5</span></p>
+                <h3 id="msgBasedOnScore">result message</h3>
+            </div>
+            <button class="restartBtn button" id="jsRestart">Restart Quiz</button>
+        </div>
+    </div>
+</body>
+</html>
